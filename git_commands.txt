@@ -1,0 +1,11 @@
+clear
+git status
+ls
+git status
+git add testing.py
+git commit -m "add into Main"
+rm testing.py
+ls
+git restore testing.py
+ls
+git status
